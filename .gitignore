@@ -5,10 +5,35 @@
 !.elasticbeanstalk/*.global.yml
 !.elasticbeanstalk/*.config.yml
 !.elasticbeanstalk/config.yml
+
+# Python
 __pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+mykeys.py
+
+# Data directories
 build/
 data/
 colab_delivery
 node_emb_disease_sim/
-*.pem
-mykeys.py
+
+# uv package manager
+.venv/
+uv.lock
+
+# IDEs
+.vscode/
+.idea/
+
+# Logs
+*.log
+logs/
