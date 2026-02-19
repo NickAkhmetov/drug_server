@@ -11,6 +11,8 @@ A Flask-based drug prediction server with Neo4j graph database backend.
 
 ## Environment Setup
 
+The `setup.sh` script helps automate the below:
+
 ### 1. Install uv (Python Package Manager)
 
 ```bash

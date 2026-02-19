@@ -1,6 +1,7 @@
 from vis import vis
 from api import api
 from config import Config, ProductionConfig, DevelopmentConfig, SERVER_ROOT
+from utils import NumpyJSONProvider
 
 from flask_cors import CORS
 from flask import Flask, jsonify, g
@@ -20,6 +21,8 @@ except ImportError:
 def create_app(config=None):
     """Create and configure an instance of the Flask application."""
     app = Flask(__name__)
+    app.json_provider_class = NumpyJSONProvider
+    app.json = NumpyJSONProvider(app)
     CORS(app)
 
     # Load configuration based on environment
